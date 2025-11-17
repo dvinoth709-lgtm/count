@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        height: auto;
+        width: auto;
+        background-color: blueviolet;
+        margin: 0%;
+        position: relative;
+    }
+    .sp{
+        height: 200px;
+        width: 400px;
+        background-color: black;
+        position: absolute;
+        top: 100px;
+        left: 300px;
+        border-radius: 20px;
+    }span{
+        color:white ;
+        font-size: 100px;
+        position: absolute;
+        top: 30px;
+        left: 100px;
+    }
+    button{
+        height: 40px;
+        width: 100px;
+        background-color: bisque;
+        color: black;
+        border: 2px black;
+        border-radius: 10px;
+        position: relative;
+        left: 350px;top: 350px;
+    }
+
+</style>
+<body>
+     <div class="sp">
+        <span id="cou">0</span>
+     </div>
+     <div class="gg">
+     <button id="add" onclick="add()">+</button>
+     <button id="reset" onclick="reset()">RESET</button>
+     <button id="sub" onclick="sub()">-</button>
+     </div>
+     <script>
+        coun=document.getElementById("cou")
+        count=0;
+        coun.textContent=count
+        function add(){
+            count++;
+            coun.textContent=count
+        }
+        function reset(){
+            count=0;
+            coun.textContent=count
+        }
+        function sub(){
+            count--;
+            coun.textContent=count
+        }
+     </script>
+</body>
+</html>
